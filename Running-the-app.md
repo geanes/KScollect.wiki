@@ -1,4 +1,4 @@
-Usage:
+Running the shiny app:
 ------
 
 ```r
