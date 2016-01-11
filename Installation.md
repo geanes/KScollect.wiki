@@ -1,6 +1,3 @@
-Installation:
--------------
-
 KidnapR is developed with **R** version 3.2.2.
 
 ```r
