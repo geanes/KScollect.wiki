@@ -1,5 +1,5 @@
 KidnapR
-=======
+
 
 Shiny application to collect subadult long-bone measurements for future inclusion in KidStats.
 
