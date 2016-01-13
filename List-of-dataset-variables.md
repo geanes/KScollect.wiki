@@ -82,40 +82,40 @@
 **man_I2**: Mandibular second incisor scored as a *factor (1-13)*. <br>
 **man_I2_side**: Mandibular second incisor side as a *factor (mixed, left, right)*. <br>
 
-## epiphyseal fusion and ossification
+## Epiphyseal fusion and ossification
 ### Femur
-FH_EF
-FGT_EF
-FLT_EF
-FDE_EF
+**FH_EF**: Femoral head fusion scored as a *factor (0-4)*. <br>
+**FGT_EF**: Greater trochanter fusion scored as a *factor (0-4)*. <br>
+**FLT_EF**: Lesser trochanter fusion scored as a *factor (0-4)*. <br>
+**FDE_EF**: Distal epiphysis fusion scored as a *factor (0-4)*. <br>
 ### Tibia
-TPE_EF
-TDE_EF
+**TPE_EF**: Proximal epiphysis fusion scored as a *factor (0-4)*. <br>
+**TDE_EF**: Distal epiphysis fusion scored as a *factor (0-4)*. <br>
 ### Fibula
-FBPE_EF
-FBDE_EF
+**FBPE_EF**: Proximal epiphysis fusion scored as a *factor (0-4)*. <br>
+**FBDE_EF**: Distal epiphysis fusion scored as a *factor (0-4)*. <br>
 ### Humerus
-HH_Oss
-HGT_Oss
-HLT_Oss
-HPE_EF
-HC_Oss
-HT_Oss
-HLE_Oss
-HCE1_EF
-HCE2_EF
-HDE_EF
-HME_EF
+**HH_Oss**: Humeral head ossification scored as a *factor (0-1)* indicating absence or presence. <br>
+**HGT_Oss**: Greater tubercle ossification scored as a *factor (0-1)* indicating absence or presence. <br>
+**HLT_Oss**: Lesser tubercle ossification scored as a *factor (0-1)* indicating absence or presence. <br>
+**HPE_EF**: Proximal epiphysis fusion scored as a *factor (0-4)*. <br>
+**HC_Oss**: Capitulum ossification scored as a *factor (0-1)* indicating absence or presence. <br>
+**HT_Oss**: Trochlea ossification scored as a *factor (0-1)* indicating absence or presence. <br>
+**HLE_Oss**: Lateral epicondyle ossification scored as a *factor (0-1)* indicating absence or presence. <br>
+**HCE1_EF**: Composite epiphysis 1 ossification scored as a *factor (0-1)* indicating absence or presence. <br>
+**HCE2_EF**: Composite epiphysis 2 ossification scored as a *factor (0-1)* indicating absence or presence. <br>
+**HDE_EF**: Distal epiphysis fusion scored as a *factor (0-4)*. <br>
+**HME_EF**: Medial epicondyle fusion scored as a *factor (0-4)*. <br>
 ### Radius
-RPE_EF
-RDE_EF
+**RPE_EF**: Proximal epiphysis fusion scored as a *factor (0-4)*. <br>
+**RDE_EF**: Distal epiphysis fusion scored as a *factor (0-4)*. <br>
 ### Ulna
-UPE_EF
-UDE_EF
+**UPE_EF**: Proximal epiphysis fusion scored as a *factor (0-4)*. <br>
+**UDE_EF**: Distal epiphysis fusion scored as a *factor (0-4)*. <br>
 ### Other
-CT_EF
-CC_Oss
-TC_Oss
-ISPR_EF
-ILIS_EF
-PC_Oss
+**CT_EF**: Calcaneal tuberosity fusion scored as a *factor (0-4)*. <br>
+**CC_Oss**: Carpal ossification count scored as a *factor (0-8)*. <br>
+**TC_Oss**: Tarsal ossification count scored as a *factor (0-7)*. <br>
+**ISPR_EF**: Ischio-pubic ramus fusion scored as a *factor (0-2)*. <br>
+**ILIS_EF**: Ilium-ischium ramus fusion scored as a *factor (0-2)*. <br>
+**PC_Oss**: Patella ossification scored as a *factor (0-1)* indicating absence or presence. <br> 
