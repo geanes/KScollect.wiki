@@ -102,8 +102,8 @@
 **HC_Oss**: Capitulum ossification scored as a *factor (0-1)* indicating absence or presence. <br>
 **HT_Oss**: Trochlea ossification scored as a *factor (0-1)* indicating absence or presence. <br>
 **HLE_Oss**: Lateral epicondyle ossification scored as a *factor (0-1)* indicating absence or presence. <br>
-**HCE1_EF**: Composite epiphysis 1 ossification scored as a *factor (0-1)* indicating absence or presence. <br>
-**HCE2_EF**: Composite epiphysis 2 ossification scored as a *factor (0-1)* indicating absence or presence. <br>
+**HCE1_EF**: Composite epiphysis 1 ossification scored as a *factor (0-1)* indicating unfused or fusing/fused. <br>
+**HCE2_EF**: Composite epiphysis 2 ossification scored as a *factor (0-1)* indicating unfused or fusing/fused. <br>
 **HDE_EF**: Distal epiphysis fusion scored as a *factor (0-4)*. <br>
 **HME_EF**: Medial epicondyle fusion scored as a *factor (0-4)*. <br>
 ### Radius
