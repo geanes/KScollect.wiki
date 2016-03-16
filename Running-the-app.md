@@ -1,4 +1,4 @@
 ```r
-library(kidnapr)
-kidnapr()
+library(KScollect)
+KScollect()
 ```
