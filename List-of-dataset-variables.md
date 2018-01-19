@@ -18,32 +18,32 @@
     
 ## Long bone measurements
 ### Femur
-**FDL**: Femur diaphysial length in millimeters as a *numeric*. <br>
+**FDL**: Femur diaphyseal length in millimeters as a *numeric*. <br>
 **FMSB**: Femur mid-shaft breadth in millimeters as a *numeric*. <br>
 **FDB**: Femur distal breadth in millimeters as a *numeric*. <br>
 **FCB**: Femur cortical breadth in millimeters as a *numeric*. <br>
 **FIB**: Femur intermedullary breadth in millimeters as a *numeric*. <br>
 ### Tibia
-**TDL**: Tibia diaphysial length in millimeters as a *numeric*. <br>
+**TDL**: Tibia diaphyseal length in millimeters as a *numeric*. <br>
 **TPB**: Tibia proximal breadth in millimeters as a *numeric*. <br>
 **TMSB**: Tibia mid-shaft breadth in millimeters as a *numeric*. <br>
 **TDB**: Tibia distal breadth in millimeters as a *numeric*. <br>
 ### Fibula
-**FBDL**: Fibula diaphysial length in millimeters as a *numeric*. <br>
+**FBDL**: Fibula diaphyseal length in millimeters as a *numeric*. <br>
 ### Humerus
-**HDL**: Humerus diaphysial length in millimeters as a *numeric*. <br>
+**HDL**: Humerus diaphyseal length in millimeters as a *numeric*. <br>
 **HPB**: Humerus proximal breadth in millimeters as a *numeric*. <br>
 **HMSB**: Humerus mid-shaft breadth in millimeters as a *numeric*. <br>
 **HDB**: Humerus distal breadth in millimeters as a *numeric*. <br>
 **HCB**: Humerus cortical breadth in millimeters as a *numeric*. <br>
 **HIB**: Humerus intermedullary breadth in millimeters as a *numeric*. <br>
 ### Radius
-**RDL**: Radius diaphysial length in millimeters as a *numeric*. <br>
+**RDL**: Radius diaphyseal length in millimeters as a *numeric*. <br>
 **RPB**: Radius proximal breadth in millimeters as a *numeric*. <br>
 **RMSB**: Radius mid-shaft breadth in millimeters as a *numeric*. <br>
 **RDB**: Radius distal breadth in millimeters as a *numeric*. <br>
 ### Ulna
-**UDL**: Ulna diaphysial length in millimeters as a *numeric*. <br>
+**UDL**: Ulna diaphyseal length in millimeters as a *numeric*. <br>
 **UMSB**: Ulna mid-shaft breadth in millimeters as a *numeric*. <br>
 
 ## Dentition
